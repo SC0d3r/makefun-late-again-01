@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_TEXT =
-  "Sorry I'm late. The self-checkout accused me of stealing, so I bought the thing I was stealing.";
+  "I was on time until the self-checkout accused me of stealing, so I bought it.";
 
 if (ENTRY_TEXT.length < 1 || ENTRY_TEXT.length > 140) {
   throw new Error(`ENTRY_TEXT must be 1-140 characters, got ${ENTRY_TEXT.length}`);
